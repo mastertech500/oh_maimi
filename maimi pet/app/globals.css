@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Poppins:wght@500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-poppins: "Poppins";
+  --font-lato: "Lato";
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #050608;
+  color: #f8f4eb;
+  font-family: var(--font-lato), Lato, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(47, 111, 202, 0.55);
+  color: #f8f4eb;
+}
+
+.luxury-border {
+  border: 1px solid rgba(239, 230, 213, 0.14);
+}
+
+.glass {
+  background: rgba(10, 12, 16, 0.58);
+  backdrop-filter: blur(18px);
+}
+
+.section-shell {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #b8d1f2;
+  outline-offset: 4px;
+}
+
+video {
+  transform: translateZ(0);
+}

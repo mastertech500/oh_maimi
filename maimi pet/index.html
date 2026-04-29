@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oh Puppies | Home-Raised Puppies</title>
+    <meta
+      name="description"
+      content="Oh Puppies raises healthy, verified puppies at home with love and responsible care."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav shell">
+        <a class="brand" href="#home" aria-label="Oh Puppies home">
+          <span class="brand-mark logo-mark"><img src="public/media/images/logo.jpg" alt="Oh Puppies logo" /></span>
+          <span>Oh Puppies</span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#pets">Pets</a>
+          <button class="gallery-menu-btn" type="button">Gallery</button>
+          <button class="faq-menu-btn" type="button">FAQ</button>
+          <a href="#footer">Contact</a>
+        </div>
+
+        <div class="header-tools" aria-label="Header tools">
+          <label class="header-search">
+            <i data-lucide="search"></i>
+            <input type="search" placeholder="Search puppies" aria-label="Search puppies" />
+          </label>
+          <a href="#footer" aria-label="Account"><i data-lucide="user"></i><span>Account</span></a>
+          <a href="#pets" aria-label="Cart"><i data-lucide="shopping-bag"></i><span>Cart</span></a>
+        </div>
+
+        <a class="mobile-order" href="#pets">Order Now</a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </nav>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="close-menu" id="closeMenu" aria-label="Close menu">
+        <i data-lucide="x"></i>
+      </button>
+      <a href="#home">Home</a>
+      <a href="#pets">Pets</a>
+      <button class="gallery-menu-btn" type="button">Gallery</button>
+      <button class="faq-menu-btn" type="button">FAQ</button>
+      <a href="#footer">Contact</a>
+      <div class="mobile-menu-socials" aria-label="Social links">
+        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a href="#" aria-label="TikTok"><i data-lucide="music-2"></i></a>
+        <a href="mailto:hello@ohpuppies.com" aria-label="Email"><i data-lucide="mail"></i></a>
+      </div>
+    </div>
+
+    <main>
+      <section class="hero" id="home">
+        <video
+          class="hero-video active"
+          src="public/media/videos/grooming-hero.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+        <video
+          class="hero-video"
+          src="public/media/videos/story.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+        <div class="hero-overlay"></div>
+        <div class="hero-gradient"></div>
+
+        <div class="hero-content shell">
+          <div class="hero-copy active" data-slide="0">
+            <h1>All You Need Is a Friend</h1>
+            <p class="hero-text">Find your perfect dog, raised with care and love</p>
+            <div class="button-row">
+              <a class="btn primary" href="#pets">Adopt a Pet <i data-lucide="chevron-right"></i></a>
+              <a class="btn secondary" href="#pets">View Puppies <i data-lucide="chevron-right"></i></a>
+            </div>
+          </div>
+
+          <div class="hero-copy" data-slide="1">
+            <h1>Home-Raised With Love</h1>
+            <p class="hero-text">Healthy puppies nurtured in a calm family environment</p>
+            <div class="button-row">
+              <a class="btn primary" href="#pets">Available Puppies <i data-lucide="chevron-right"></i></a>
+              <a class="btn secondary" href="#footer">Contact Us <i data-lucide="chevron-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip">
+        <div class="shell trust-grid">
+          <div><i data-lucide="stethoscope"></i><span>Vet-checked pets</span></div>
+          <div><i data-lucide="shield-check"></i><span>Responsible breeding</span></div>
+          <div><i data-lucide="check-circle-2"></i><span>Safe adoption process</span></div>
+          <div><i data-lucide="home"></i><span>Home-raised puppies</span></div>
+        </div>
+      </section>
+
+      <section class="home-story">
+        <div class="shell home-story-card reveal">
+          <div class="home-story-image">
+            <img src="public/media/images/pet-10.jpeg" alt="Home-raised puppy" />
+          </div>
+          <div class="home-story-copy">
+            <p class="eyebrow">Raised at home</p>
+            <h2>Healthy Puppies Raised With Patience, Love, and Care</h2>
+            <p class="lead">
+              Every puppy is raised inside a caring home environment, surrounded by daily attention,
+              gentle handling, and the kind of early comfort that helps them grow with confidence.
+            </p>
+            <p>
+              Oh Puppies focuses on responsible home breeding, healthy routines, and thoughtful
+              matching. Each puppy receives age-appropriate care, social interaction, and a careful
+              transition process so families can welcome a companion who is loved, prepared, and ready
+              for a beautiful new home.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pets-section" id="pets">
+        <div class="shell">
+          <div class="pet-market-head reveal">
+            <div>
+              <p class="eyebrow">Available puppies</p>
+              <h2>Choose Your Perfect Live Companion</h2>
+            </div>
+            <p>
+              Browse home-raised puppies with refined filters for breed, age, color, size, and
+              family fit.
+            </p>
+          </div>
+
+          <div class="pet-boutique-layout">
+            <aside class="pet-filter-panel reveal" aria-label="Puppy filters">
+              <div class="filter-panel-top">
+                <span>Refine</span>
+                <button class="filter-chip active" type="button" data-filter="all">Reset all</button>
+              </div>
+
+              <div class="filter-group">
+                <button class="filter-toggle" type="button">Breed <i data-lucide="chevron-down"></i></button>
+                <div class="filter-options">
+                  <button class="filter-chip" type="button" data-filter="poodle">Toy Poodle</button>
+                  <button class="filter-chip" type="button" data-filter="maltipoo">Maltipoo</button>
+                  <button class="filter-chip" type="button" data-filter="frenchie">French Bulldog</button>
+                  <button class="filter-chip" type="button" data-filter="cavapoo">Cavapoo</button>
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <button class="filter-toggle" type="button">Age <i data-lucide="chevron-down"></i></button>
+                <div class="filter-options">
+                  <button class="filter-chip" type="button" data-filter="young">Under 10 weeks</button>
+                  <button class="filter-chip" type="button" data-filter="tenplus">10-12 weeks</button>
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <button class="filter-toggle" type="button">Type <i data-lucide="chevron-down"></i></button>
+                <div class="filter-options">
+                  <button class="filter-chip" type="button" data-filter="small">Small breed</button>
+                  <button class="filter-chip" type="button" data-filter="family">Family ready</button>
+                  <button class="filter-chip" type="button" data-filter="value">Under $2,000</button>
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <button class="filter-toggle" type="button">Color <i data-lucide="chevron-down"></i></button>
+                <div class="filter-options">
+                  <button class="filter-chip swatch" type="button" data-filter="cream"><span style="--swatch:#d7ad79"></span>Cream</button>
+                  <button class="filter-chip swatch" type="button" data-filter="white"><span style="--swatch:#f8f4eb"></span>White</button>
+                  <button class="filter-chip swatch" type="button" data-filter="bluecoat"><span style="--swatch:#8895aa"></span>Blue coat</button>
+                </div>
+              </div>
+
+              <div class="filter-note">
+                <i data-lucide="shield-check"></i>
+                <p>Every puppy is raised at home and reviewed before reservation.</p>
+              </div>
+            </aside>
+
+            <div class="pet-results">
+              <div class="pet-results-bar reveal">
+                <div>
+                  <span class="results-count">Showing 4 of 24 puppies</span>
+                  <strong>Recommended for loving homes</strong>
+                </div>
+                <button type="button"><i data-lucide="sliders-horizontal"></i> Best match</button>
+              </div>
+
+              <div class="pet-grid">
+                <article class="pet-card reveal" data-tags="all small value family poodle tenplus cream" data-age="10">
+                  <div class="pet-image-wrap">
+                    <img src="public/media/images/pet-1.jpeg" alt="Toy Poodle" />
+                    <div class="pet-actions">
+                      <button type="button" aria-label="Add Toy Poodle"><i data-lucide="plus"></i></button>
+                      <button type="button" aria-label="Love Toy Poodle"><i data-lucide="heart"></i></button>
+                      <button class="pet-zoom" type="button" aria-label="View Toy Poodle"><i data-lucide="search"></i></button>
+                    </div>
+                  </div>
+                  <div class="pet-info">
+                    <span class="pet-age">10 weeks</span>
+                    <h3>Toy Poodle</h3>
+                    <p class="pet-breed">Breed: Toy Poodle</p>
+                    <p class="pet-description">Gentle, bright, and raised at home with daily social care.</p>
+                    <footer><strong>$1,850</strong><a href="#footer">Reserve</a></footer>
+                  </div>
+                </article>
+                <article class="pet-card reveal" data-tags="all small value family maltipoo tenplus white" data-age="12">
+                  <div class="pet-image-wrap">
+                    <img src="public/media/images/pet-2.jpeg" alt="Maltipoo" />
+                    <div class="pet-actions">
+                      <button type="button" aria-label="Add Maltipoo"><i data-lucide="plus"></i></button>
+                      <button type="button" aria-label="Love Maltipoo"><i data-lucide="heart"></i></button>
+                      <button class="pet-zoom" type="button" aria-label="View Maltipoo"><i data-lucide="search"></i></button>
+                    </div>
+                  </div>
+                  <div class="pet-info">
+                    <span class="pet-age">12 weeks</span>
+                    <h3>Maltipoo</h3>
+                    <p class="pet-breed">Breed: Maltipoo</p>
+                    <p class="pet-description">Soft-natured companion with an affectionate, people-loving temperament.</p>
+                    <footer><strong>$1,650</strong><a href="#footer">Reserve</a></footer>
+                  </div>
+                </article>
+                <article class="pet-card reveal" data-tags="all family frenchie tenplus bluecoat" data-age="11">
+                  <div class="pet-image-wrap">
+                    <img src="public/media/images/pet-3.jpeg" alt="French Bulldog" />
+                    <div class="pet-actions">
+                      <button type="button" aria-label="Add French Bulldog"><i data-lucide="plus"></i></button>
+                      <button type="button" aria-label="Love French Bulldog"><i data-lucide="heart"></i></button>
+                      <button class="pet-zoom" type="button" aria-label="View French Bulldog"><i data-lucide="search"></i></button>
+                    </div>
+                  </div>
+                  <div class="pet-info">
+                    <span class="pet-age">11 weeks</span>
+                    <h3>French Bulldog</h3>
+                    <p class="pet-breed">Breed: French Bulldog</p>
+                    <p class="pet-description">Confident, playful, and carefully monitored for health and comfort.</p>
+                    <footer><strong>$2,400</strong><a href="#footer">Reserve</a></footer>
+                  </div>
+                </article>
+                <article class="pet-card reveal" data-tags="all small young value family cavapoo cream" data-age="9">
+                  <div class="pet-image-wrap">
+                    <img src="public/media/images/pet-5.jpeg" alt="Cavapoo" />
+                    <div class="pet-actions">
+                      <button type="button" aria-label="Add Cavapoo"><i data-lucide="plus"></i></button>
+                      <button type="button" aria-label="Love Cavapoo"><i data-lucide="heart"></i></button>
+                      <button class="pet-zoom" type="button" aria-label="View Cavapoo"><i data-lucide="search"></i></button>
+                    </div>
+                  </div>
+                  <div class="pet-info">
+                    <span class="pet-age">9 weeks</span>
+                    <h3>Cavapoo</h3>
+                    <p class="pet-breed">Breed: Cavapoo</p>
+                    <p class="pet-description">Sweet, social, and ready for a loving family transition.</p>
+                    <footer><strong>$1,950</strong><a href="#footer">Reserve</a></footer>
+                  </div>
+                </article>
+              </div>
+
+              <div class="pet-pagination reveal" aria-label="Puppy listing pagination">
+                <button class="active" type="button">1</button>
+                <button type="button">2</button>
+                <button type="button">3</button>
+                <span>...</span>
+                <button type="button">6</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section discover-section">
+        <div class="shell">
+          <div class="discover-head reveal">
+            <p class="eyebrow">Find your fit</p>
+            <h2>Not Sure Which Puppy Matches Your Life?</h2>
+            <p>
+              Explore guided recommendations, care stories, and practical notes before choosing your
+              new companion.
+            </p>
+          </div>
+
+          <div class="discover-grid">
+            <article class="discover-card quiz-card reveal">
+              <div>
+                <i data-lucide="clipboard-list"></i>
+                <span>2 minute guide</span>
+              </div>
+              <h3>Take the Puppy Match Quiz</h3>
+              <p>Answer a few lifestyle questions and discover breeds that fit your home, pace, and personality.</p>
+              <a href="#pets">Start Quiz <i data-lucide="chevron-right"></i></a>
+            </article>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section steps-section">
+        <div class="shell">
+          <div class="section-intro reveal">
+            <p class="eyebrow">How it works</p>
+            <h2>A Simple, Secure Path Home</h2>
+            <p>Three calm steps from first look to first cuddle, with care support built in.</p>
+          </div>
+          <div class="step-grid">
+            <div class="step-card reveal"><i data-lucide="heart"></i><h3>Choose your pet</h3><p>Explore verified dogs and find the one that feels right.</p></div>
+            <div class="step-card reveal"><i data-lucide="shield-check"></i><h3>Reserve securely</h3><p>Hold your companion through a clear and protected process.</p></div>
+            <div class="step-card reveal"><i data-lucide="home"></i><h3>Bring them home</h3><p>Receive guidance for a smooth, loving transition into your family.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section">
+        <div class="shell">
+          <div class="section-intro reveal">
+            <p class="eyebrow">Client stories</p>
+            <h2>Loved by Families, Trusted by Pets</h2>
+            <p>Real moments from families who found companionship and care through Oh Puppies.</p>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial reveal">
+              <div class="person"><img src="public/media/images/pet-9.jpeg" alt="Alicia Morgan" /><div><h3>Alicia Morgan</h3><p>Cavapoo - 9 weeks</p></div></div>
+              <img class="dog" src="public/media/images/pet-5.jpeg" alt="Cavapoo" />
+              <div class="stars">★★★★★</div>
+              <p>"The whole experience felt warm and careful. Our puppy came home healthy, calm, and clearly loved."</p>
+            </article>
+            <article class="testimonial reveal">
+              <div class="person"><img src="public/media/images/pet-10.jpeg" alt="Nathan Cole" /><div><h3>Nathan Cole</h3><p>Toy Poodle - 10 weeks</p></div></div>
+              <img class="dog" src="public/media/images/pet-1.jpeg" alt="Toy Poodle" />
+              <div class="stars">★★★★★</div>
+              <p>"You can tell the puppies are raised with real care. Our little one adjusted so quickly at home."</p>
+            </article>
+            <article class="testimonial reveal">
+              <div class="person"><img src="public/media/images/pet-4.jpeg" alt="Maya Ellis" /><div><h3>Maya Ellis</h3><p>Maltipoo - 12 weeks</p></div></div>
+              <img class="dog" src="public/media/images/pet-2.jpeg" alt="Maltipoo" />
+              <div class="stars">★★★★★</div>
+              <p>"Premium without feeling cold. We felt guided, protected, and genuinely excited at every step."</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <img src="public/media/images/pet-3.jpeg" alt="Perfect companion" />
+        <div></div>
+        <div class="shell reveal">
+          <h2>Find Your Perfect Companion Today</h2>
+          <div class="button-row center">
+            <a class="btn primary" href="#pets">Adopt a Pet <i data-lucide="chevron-right"></i></a>
+            <a class="btn secondary" href="#footer">Reserve Securely <i data-lucide="chevron-right"></i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="shell footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home">
+            <span class="brand-mark logo-mark"><img src="public/media/images/logo.jpg" alt="Oh Puppies logo" /></span>
+            <span>Oh Puppies</span>
+          </a>
+          <p>Home-raised puppies, verified care, and a calmer path into lifelong companionship.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="#home">Home</a>
+          <a href="#pets">Pets</a>
+          <button class="gallery-menu-btn" type="button">Gallery</button>
+          <button class="faq-menu-btn" type="button">FAQ</button>
+          <a href="#footer">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h3>Promise</h3>
+          <span>Vet-checked puppies</span>
+          <span>Home-raised care</span>
+          <span>Responsible breeding</span>
+          <span>Secure reservation</span>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact</h3>
+          <a href="tel:+13055550188"><i data-lucide="phone"></i> +1 (305) 555-0188</a>
+          <a href="mailto:hello@ohpuppies.com"><i data-lucide="mail"></i> hello@ohpuppies.com</a>
+          <p><i data-lucide="map-pin"></i> Miami, Florida</p>
+        </div>
+      </div>
+      <div class="shell footer-bottom">
+        <span>(c) 2026 Oh Puppies. All rights reserved.</span>
+        <span>Raised with care. Reserved with confidence.</span>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+      <button aria-label="Close gallery"><i data-lucide="x"></i></button>
+      <div class="gallery-modal">
+        <div class="gallery-modal-heading">
+          <p class="eyebrow">Gallery</p>
+          <h2>Care, Companionship, and Beautiful Moments</h2>
+        </div>
+        <div class="gallery-grid">
+          <button><img src="public/media/images/pet-4.jpeg" alt="Gallery pet" /></button>
+          <button><img src="public/media/images/pet-6.jpeg" alt="Gallery pet" /></button>
+          <button><img src="public/media/images/pet-7.jpeg" alt="Gallery pet" /></button>
+          <button><img src="public/media/images/pet-8.jpeg" alt="Gallery pet" /></button>
+          <button><img src="public/media/images/pet-9.jpeg" alt="Gallery pet" /></button>
+          <button><img src="public/media/images/pet-10.jpeg" alt="Gallery pet" /></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="image-viewer" id="imageViewer">
+      <button aria-label="Close image"><i data-lucide="x"></i></button>
+      <img src="" alt="Expanded gallery image" />
+    </div>
+
+    <div class="faq-modal" id="faqModal">
+      <button class="modal-close" aria-label="Close FAQ"><i data-lucide="x"></i></button>
+      <div class="faq-panel">
+        <div class="gallery-modal-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Everything Important, Answered Clearly</h2>
+          <p>A few details families usually ask before reserving a puppy or preparing for adoption.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item"><button>Are all pets vet-checked?<i data-lucide="plus"></i></button><p>Yes. Every pet is reviewed for health, temperament, and readiness before being listed for reservation.</p></div>
+          <div class="faq-item"><button>Can I reserve a puppy before visiting?<i data-lucide="plus"></i></button><p>Yes. We offer a secure reservation process so your chosen companion is held while we finalize details.</p></div>
+          <div class="faq-item"><button>How are the puppies raised?<i data-lucide="plus"></i></button><p>They are raised at home with daily attention, early socialization, and age-appropriate care routines.</p></div>
+          <div class="faq-item"><button>Is after-adoption guidance available?<i data-lucide="plus"></i></button><p>Yes. Oh Puppies helps with transition guidance, feeding notes, and early settling-in support after adoption.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
